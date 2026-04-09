@@ -1,0 +1,19 @@
+[Unit]
+Description=Ferrite SSH Dashboard Server
+After=network.target
+
+[Service]
+Type=simple
+User=ferrite
+Group=ferrite
+ExecStart=/usr/local/bin/ferrite
+Restart=on-failure
+RestartSec=5
+Environment=FERRITE_PORT=2222
+Environment=FERRITE_HOST=0.0.0.0
+Environment=FERRITE_DB=/var/lib/ferrite/ferrite.db
+Environment=RUST_LOG=info
+WorkingDirectory=/var/lib/ferrite
+
+[Install]
+WantedBy=multi-user.target

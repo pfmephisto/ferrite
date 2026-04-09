@@ -1,0 +1,16 @@
+[package]
+name = "ferrite"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+russh = "0.44"
+russh-keys = "0.44"
+ratatui = { version = "0.26", default-features = false }
+tokio = { version = "1", features = ["full"] }
+chrono = "0.4"
+anyhow = "1"
+async-trait = "0.1"
+rusqlite = { version = "0.31", features = ["bundled"] }
+log = "0.4"
+env_logger = "0.11"
